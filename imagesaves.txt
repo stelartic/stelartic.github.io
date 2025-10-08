@@ -1,0 +1,17 @@
+      background-image: url('https://i.pinimg.com/736x/e1/c4/9b/e1c49b1e443ca39c8256db51cc');
+
+
+      background-image: url('https://i.pinimg.com/1200x/83/01/26/8301264e34262469712e5b14448ca899.jpg');
+
+
+<iframe src="https://www3.cbox.ws/box/?boxid=3549261&boxtag=hQg60k" width="100%" height="400" allowtransparency="no" allow="autoplay" frameborder="20" marginheight="60" marginwidth="70" scrolling="auto"></iframe>	
+
+
+   .texto{
+      font-size: 15px;
+      text-transform: uppercase;
+      border: 2px #000;
+      animation: animate_text 15s linear infinite;
+
+<img src="https://i.pinimg.com/736x/83/1a/5c/831a5c58ced1eacfd6d401aff0e01a1e.jpg" alt="avril magazine" width="500" > <br><br>
+          <img src="https://i.pinimg.com/736x/70/b6/cc/70b6cc3baac057727c25a6c62f674c2e.jpg" alt="emy magazine" width="500"> <br><br>
